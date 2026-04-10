@@ -1,0 +1,13 @@
+1: Git init cria um repositório novo,git clone copia um existente.
+2: Mostra o estado dos arquivos no repositório.
+3: Prepara os arquivos para o commit.
+4: git fecth baixa mudanças, git pull baixa e aplica.
+5: É uma ramificação para trabalhar sem afetr o código principal.
+6: Pedido para juntar alterações.
+7: Origem é sua branch, destino é a que vai receber.
+8: Da conflito e precisa resolver.
+9: Ignora arquivos no Git.
+10: Documentação do projeto.
+
+Aluno: Itamar Kauan Pereira dos Saontos
+Matricula: 01835053 
